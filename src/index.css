@@ -1,0 +1,48 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+
+/* RESET ABSOLUTO */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  overflow-x: hidden;
+}
+
+/* El #root a veces viene con display: flex y center por defecto en Vite */
+#root {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important; /* Esto rompe el centrado forzado */
+}
+
+/* Por si acaso estás usando la etiqueta <main> en App.jsx */
+main {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+:root {
+  --font-heading: "Manrope", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3,
+.trayectoria-intro h2,
+.trayectoria-image-caption h3,
+.trayectoria-image-number strong,
+.trayectoria-bottom h3,
+.stat-number {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
